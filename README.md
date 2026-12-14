@@ -47,7 +47,7 @@ If an account has revenue and open AR, its parent is not changed. A new account 
 
 ## Decisions I had to make
 
-- **Kettering:** there are three accounts, none under Bellhaven, with no revenue or contacts to tell them apart. I kept the Harborview one because the About page says Harborview joined Bellhaven. This is the one I am least sure about.
+- **Kettering:** there are three accounts, none under Bellhaven, with no revenue or contacts to tell them apart. One has no parent. The other two are under Harborview and Cedar Trail, and the About page says communities from both joined Bellhaven. I kept the Harborview one because its street is also written exactly as on the website ("Pike", while the Cedar Trail one has "Pk"). That is a weak tie-breaker, so this is the one I am least sure about.
 - **Coldwater and Alliance:** they are not on the site, but nothing shows who owns them now. I set them to Needs Review with a note and left the parent as it is.
 - **Names:** I use the exact name from the website. If it was a real rename, the old name goes in the note.
 - **Phones and contacts:** phone differences are shown but not changed, since the CRM number could be a direct line. Contacts on duplicate accounts are not moved.
